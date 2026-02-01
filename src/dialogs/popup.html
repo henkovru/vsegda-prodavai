@@ -1,0 +1,36 @@
+<div class="popup-root">
+  <button type="button" class="popup__close" data-fancybox-close aria-label="Закрыть">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <div class="popup__wrapper">
+    <div class="popup__form-col">
+      <h3 class="popup__title">Подать заявку</h3>
+      <form class="popup__form" id="form-request">
+        <label class="popup__field">
+          <span class="popup__label">Ваше ФИО</span>
+          <input type="text" name="fio" class="popup__input" required>
+        </label>
+        <label class="popup__field">
+          <span class="popup__label">Номер</span>
+          <input type="tel" name="number" class="popup__input" autocomplete="tel" required>
+        </label>
+        <label class="popup__field">
+          <span class="popup__label">E-mail</span>
+          <input type="email" name="email" class="popup__input" required>
+        </label>
+        <div class="popup__submit-wrap">
+          <button type="submit" class="popup__submit btn-primary" id="form-request-submit">Отправить</button>
+        </div>
+        <label class="popup__checkbox">
+          <input type="checkbox" name="consent_personal" value="1" checked class="popup__checkbox-input">
+          <span>Отправляя форму, Вы даете согласие на обработку Ваших персональных данных <a href="/dialogs/agreement.html" class="popup__doc-link" data-fancybox data-type="ajax" data-src="/dialogs/agreement.html">подробнее</a></span>
+        </label>
+        <label class="popup__checkbox">
+          <input type="checkbox" name="consent_mailing" value="1" class="popup__checkbox-input">
+          <span>Согласие на получение рекламной и информационной рассылки <a href="/dialogs/mailing-consent.html" class="popup__doc-link" data-fancybox data-type="ajax" data-src="/dialogs/mailing-consent.html">подробнее</a></span>
+        </label>
+      </form>
+    </div>
+    <img src="img/png/popup__image.png" alt="" class="popup__image">
+  </div>
+</div>

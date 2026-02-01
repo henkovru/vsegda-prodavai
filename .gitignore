@@ -1,0 +1,33 @@
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+
+# Переменные окружения и секреты
+.env
+.env.local
+.env.*.local
+
+# Логи и кэш
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+.cache/
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.temp
+.temp/
+tmp/
+temp/

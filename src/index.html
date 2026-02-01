@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="img/svg/favicon.svg">
+  <link rel="preload" href="fonts/Inter/Inter-Regular.otf" as="font" type="font/otf" crossorigin>
+  <title>ВСЕГДА СЕЗОН — платформа для продавцов и производителей растений</title>
+</head>
+<body class="antialiased text-[#070304] bg-white">
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <img src="img/svg/favicon.svg" alt="" class="preloader__icon" width="48" height="48">
+  </div>
+  <div id="header-placeholder"></div>
+
+  <!-- Hero -->
+  <section class="hero relative overflow-hidden mb-12 sm:mb-20 lg:mb-[120px]">
+    <div class="hero__bg absolute left-1/2 -translate-x-1/2 w-[98vw] inset-y-0 pointer-events-none overflow-hidden rounded-3xl max-sm:rounded-none" aria-hidden="true">
+      <picture class="block w-full h-full">
+        <source media="(max-width: 767px)" srcset="img/png/hero__bg_mb.png">
+        <img src="img/png/hero__bg.png" alt="" class="w-full h-full object-cover" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
+    <div class="container relative z-10">
+      <div class="hero__wrapper grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div class="hero__content">
+          <h1 class="hero__title section-title mb-4 sm:mb-6">
+            Платформа для продавцов и&nbsp;производителей растений
+          </h1>
+          <p class="hero__text text-base mb-6">
+            Платформа с самым большим количеством покупателей саженцев и растений в России для максимального роста ваших продаж.
+          </p>
+          <ul class="hero__list text-base space-y-3 mb-6">
+            <li class="list-check">
+              <span class="list-check__icon inline-block w-3 h-3 rounded-full bg-[#EB8044] flex-shrink-0 mt-1.5 mr-2" aria-hidden="true"></span>
+              <span>Партнёрские отношения</span>
+            </li>
+            <li class="list-check">
+              <span class="list-check__icon inline-block w-3 h-3 rounded-full bg-[#EB8044] flex-shrink-0 mt-1.5 mr-2" aria-hidden="true"></span>
+              <span>Устойчивый рост - не обещание, а система</span>
+            </li>
+            <li class="list-check">
+              <span class="list-check__icon inline-block w-3 h-3 rounded-full bg-[#EB8044] flex-shrink-0 mt-1.5 mr-2" aria-hidden="true"></span>
+              <span>Мы растим продажи вместе - сильнее, чем поодиночке</span>
+            </li>
+          </ul>
+          <p class="hero__subtext text-base mb-6">
+            Подай заявку сегодня и получи первые продажи без комиссии.
+          </p>
+          <button type="button" class="btn-primary hero__cta w-full sm:w-auto" data-fancybox data-type="ajax" data-src="/dialogs/popup.html">
+            Подать заявку
+          </button>
+        </div>
+        <div class="hero__visual relative flex justify-center lg:justify-end items-end">
+          <img src="img/png/hero__apple-for-telephone.png" alt="" class="hero__apple absolute bottom-0 left-1/2 -translate-x-1/2 max-w-none origin-bottom z-0" aria-hidden="true" decoding="async">
+          <img src="img/png/hero__telephone.png" alt="Приложение ВСЕГДА СЕЗОН" class="hero__telephone relative z-10 self-end" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Finance -->
+  <section class="finance mb-16 sm:mb-20 lg:mb-[120px]" id="finance">
+    <div class="container">
+      <div class="finance__wrapper grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+        <div class="finance__content flex flex-col min-h-0">
+          <h2 class="section-title finance__title mb-8 sm:mb-12">Финансы</h2>
+          <div class="finance__body">
+            <div class="flex-shrink-0">
+              <h3 class="finance__subtitle text-2xl mb-6">Мы <span class="text-[#438730]">убираем</span> комиссию на входе!</h3>
+              <ul class="finance__list text-base space-y-3 mb-12">
+                <li class="list-check">
+                  <img src="img/svg/check-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+                  <span>0% комиссии первые 2 недели → первые заказы и проверка спроса</span>
+                </li>
+                <li class="list-check">
+                  <img src="img/svg/check-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+                  <span>10% комиссия всю весну</span>
+                </li>
+                <li class="list-check">
+                  <img src="img/svg/check-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+                  <span>Дальше наша комиссия 20% с товаров проданных на нашей платформе</span>
+                </li>
+              </ul>
+              <h3 class="finance__no-title text-2xl text-[#070304] mb-6">Чего у нас <span class="text-[#FF3B30]">нет</span></h3>
+              <ul class="finance__no-list text-base space-y-3 mb-12">
+                <li class="flex items-start gap-3">
+                  <img src="img/svg/cross-icon.svg" alt="" class="list-cross__icon w-5 h-5 flex-shrink-0 mt-0.5" width="20" height="20">
+                  <span>платы за размещение</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <img src="img/svg/cross-icon.svg" alt="" class="list-cross__icon w-5 h-5 flex-shrink-0 mt-0.5" width="20" height="20">
+                  <span>обязательной рекламы</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <img src="img/svg/cross-icon.svg" alt="" class="list-cross__icon w-5 h-5 flex-shrink-0 mt-0.5" width="20" height="20">
+                  <span>платных услуг «для видимости»</span>
+                </li>
+              </ul>
+            </div>
+            <button type="button" class="btn-primary finance__cta w-full sm:w-auto" data-fancybox data-type="ajax" data-src="/dialogs/popup.html">
+              Получить индивидуальное предложение о партнерстве
+            </button>
+          </div>
+        </div>
+        <div class="finance__image-wrap relative min-h-0">
+          <div class="finance__image-box absolute inset-0 rounded-2xl overflow-hidden flex items-center justify-center">
+            <img src="img/png/finance__image.png" alt="Рост и развитие" class="finance__image max-w-full max-h-full w-auto h-auto object-contain" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer -->
+  <section class="offer mb-16 sm:mb-20 lg:mb-[120px]" id="offer">
+    <div class="container">
+      <h2 class="section-title offer__title">Что мы предлагаем</h2>
+      <div class="offer__entry-wrap w-full overflow-visible my-10 sm:my-16 px-4 sm:px-8 py-6 sm:py-8 bg-[#F5F5F5] rounded-3xl sm:rounded-full">
+        <div class="offer__entry relative flex w-full text-xl sm:text-3xl overflow-visible flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-0">
+          <img src="img/png/offer__icon_rub.png" alt="" class="offer__icon-rub absolute left-0 top-0 -translate-y-1/2 w-12 h-14 sm:w-[75px] sm:h-[90px] shrink-0" width="75" height="90" loading="lazy" decoding="async">
+          <p class="ml-16 sm:ml-24 font-semibold"><span class="text-[#EB8044]">0 рублей</span> <span class="text-[#070304]">вход на площадку</span></p>
+        </div>
+      </div>
+      <h3 class="offer__intro text-2xl font-bold text-[#070304] mb-8">
+        Мы предлагаем партнёрские отношения, где каждый отвечает за:
+      </h3>
+      <div class="offer__blocks grid md:grid-cols-2 gap-6 items-stretch">
+        <div class="offer__block offer__block_platform rounded-[48px] p-6 sm:p-12 text-white" style="background: linear-gradient(to bottom right, #266709 0%, #266709 50%, #94AC5D 100%);">
+          <h5 class="offer__block-title text-2xl font-bold mb-8">Что мы берем на себя:</h5>
+          <ul class="offer__block-list text-base space-y-3">
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Привлечение садоводов</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Риски и сопровождение</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Помогаем с оформлением карточек</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Проводим фотосессии вашего товара</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Рекомендации по карточкам</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Общая аналитика спроса и предложения</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>Общение с покупателем</span>
+            </li>
+          </ul>
+        </div>
+        <div class="offer__block offer__block_partner rounded-[48px] p-6 sm:p-12 bg-[#F5E6DC] text-[#070304]">
+          <h5 class="offer__block-title text-2xl font-bold text-[#070304] mb-8">Продавец отвечает за:</h5>
+          <ul class="offer__block-list text-base space-y-3">
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>качество посадочного материала</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>упаковку</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-orange.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span>отгрузку</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section class="advantages mb-16 sm:mb-20 lg:mb-[120px]" id="advantages">
+    <div class="container">
+      <h2 class="section-title advantages__title mb-6 sm:mb-10">
+        Еще не решили? Вот еще несколько наших преимуществ
+      </h2>
+      <div class="advantages__grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-12">
+        <div class="advantages__card rounded-3xl sm:rounded-[48px] py-8 px-6 sm:py-[55px] sm:px-[35px] bg-[#F7F7F7] flex flex-col items-center text-center">
+          <div class="advantages__icon-wrap rounded-full w-16 h-16 sm:w-20 sm:h-20 lg:w-30 lg:h-30 flex items-center justify-center overflow-hidden mb-6 sm:mb-12 shrink-0">
+            <img src="img/png/advantages__icon_1.png" alt="" class="advantages__icon w-full h-full object-contain" loading="lazy" decoding="async">
+          </div>
+          <p class="advantages__card-text text-[#070304] text-base sm:text-xl font-semibold">40 000 целевых покупателей в месяц</p>
+        </div>
+        <div class="advantages__card rounded-3xl sm:rounded-[48px] py-8 px-6 sm:py-[55px] sm:px-[35px] bg-[#F7F7F7] flex flex-col items-center text-center">
+          <div class="advantages__icon-wrap rounded-full w-16 h-16 sm:w-20 sm:h-20 lg:w-30 lg:h-30 flex items-center justify-center overflow-hidden mb-6 sm:mb-12 shrink-0">
+            <img src="img/png/advantages__icon_2.png" alt="" class="advantages__icon w-full h-full object-contain" loading="lazy" decoding="async">
+          </div>
+          <p class="advantages__card-text text-[#070304] text-base sm:text-xl font-semibold">Люди, уже покупающие луковицы и саженцы</p>
+        </div>
+        <div class="advantages__card rounded-3xl sm:rounded-[48px] py-8 px-6 sm:py-[55px] sm:px-[35px] bg-[#F7F7F7] flex flex-col items-center text-center">
+          <div class="advantages__icon-wrap rounded-full w-16 h-16 sm:w-20 sm:h-20 lg:w-30 lg:h-30 flex items-center justify-center overflow-hidden mb-6 sm:mb-12 shrink-0">
+            <img src="img/png/advantages__icon_3.png" alt="" class="advantages__icon w-full h-full object-contain" loading="lazy" decoding="async">
+          </div>
+          <p class="advantages__card-text text-[#070304] text-base sm:text-xl font-semibold">Повторный спрос (ежегодные посадки)</p>
+        </div>
+        <div class="advantages__card rounded-3xl sm:rounded-[48px] py-8 px-6 sm:py-[55px] sm:px-[35px] bg-[#F7F7F7] flex flex-col items-center text-center">
+          <div class="advantages__icon-wrap rounded-full w-16 h-16 sm:w-20 sm:h-20 lg:w-30 lg:h-30 flex items-center justify-center overflow-hidden mb-6 sm:mb-12 shrink-0">
+            <img src="img/png/advantages__icon_4.png" alt="" class="advantages__icon w-full h-full object-contain" loading="lazy" decoding="async">
+          </div>
+          <p class="advantages__card-text text-[#070304] text-base sm:text-xl font-semibold">География: вся Россия</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Difference -->
+  <section class="difference mb-16 sm:mb-20 lg:mb-[120px]" id="difference">
+    <div class="container">
+      <h2 class="section-title difference__title mb-8 sm:mb-12">Чем мы отличаемся от других решений?</h2>
+      <p class="difference__intro text-base text-[#070304] mb-12 max-w-2xl">
+        Мы делаем удобную площадку для продавцов и производителей, которая помогает увеличить продажи за счет большого количества покупателей со всей России
+      </p>
+      <h4 class="difference__subtitle text-2xl font-bold text-[#070304] mb-8">А еще мы даем <span class="text-[#EB8044]">максимальную</span> помощь на всех этапах нашего партнерства</h4>
+      <p class="difference__list-intro text-xl font-semibold text-[#070304] mb-6">Мы создаём:</p>
+      <ul class="difference__list space-y-3">
+        <li class="list-check">
+          <img src="img/svg/check-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+          <span>Создаем пространство для расширения географии продаж</span>
+        </li>
+        <li class="list-check">
+          <img src="img/svg/check-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+          <span>Доступ к покупателю и поддержку экспертов</span>
+        </li>
+        <li class="list-check">
+          <img src="img/svg/check-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+          <span>Инфраструктуру доверия для покупателя</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Choice -->
+  <section class="choice mb-16 sm:mb-20 lg:mb-[120px]" id="choice">
+    <div class="container">
+      <h2 class="section-title choice__title mb-8 sm:mb-10">Ваш выбор</h2>
+      <div class="choice__grid grid md:grid-cols-3 gap-6 sm:gap-8">
+        <div class="choice__card rounded-[48px] p-6 sm:p-12 bg-[#F7F7F7] text-[#070304]">
+          <h3 class="choice__card-title text-2xl font-bold mb-4">Маркетплейсы такие как: WB, Ozon и др.</h3>
+          <ul class="choice__card-list space-y-6">
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Классические маркетплейсы не учитывают специфику живого товара</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Большие комиссии (до 70%)</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Отсутствие экспертизы</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Берут деньги, но не всегда дают клиента</span>
+            </li>
+          </ul>
+        </div>
+        <div class="choice__card rounded-[48px] p-6 sm:p-12 bg-[#F7F7F7] text-[#070304]">
+          <h3 class="choice__card-title text-2xl font-bold mb-4">Собственный маркетинг и реклама</h3>
+          <ul class="choice__card-list space-y-6">
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Дорого – средние затраты на маркетинг 500 000 Р</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Нестабильно – благодаря ежедневной аналитике ВСЕГО рынка России мы отвечаем быстро</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/sad-icon.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Тесты и сливы бюджета</span>
+            </li>
+          </ul>
+        </div>
+        <div class="choice__card choice__card_highlight rounded-[48px] p-6 sm:p-12 bg-[#266709] text-white flex flex-col">
+          <div class="choice__card-logo mb-4">
+            <img src="img/svg/choice__logo.svg" alt="ВСЕГДА СЕЗОН" class="choice__card-logo-img h-10 sm:h-12 w-auto max-h-14 mb-4" width="223" height="49" loading="lazy" decoding="async">
+          </div>
+          <ul class="choice__card-list space-y-6 mb-4">
+            <li class="list-check">
+              <img src="img/svg/check-smile.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Уже имеет покупателей</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-smile.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Берет маркетинг на себя</span>
+            </li>
+            <li class="list-check">
+              <img src="img/svg/check-smile.svg" alt="" class="list-check__icon w-5 h-5 flex-shrink-0" width="20" height="20">
+              <span class="text-base">Снижает стоимость привлечения до нуля для продавца</span>
+            </li>
+          </ul>
+          <p class="choice__card-text text-base text-white mt-12 mb-6">Имеет экспертов из сферы растениеводства, бизнеса и продаж, которые будут работать на&nbsp;вас.</p>
+          <div class="choice__card-cta mt-auto flex items-center gap-3 rounded-xl">
+            <img src="img/png/offer__icon_rub.png" alt="" class="choice__card-coin w-10 h-10 flex-shrink-0 object-contain" width="40" height="40" loading="lazy" decoding="async">
+            <p class="choice__card-cta-text text-base font-semibold text-white">Мы берем 0 Р за тест продаж на нашей платформе!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews. Бекенд: передать массив отзывов в data-reviews (JSON). Каждый элемент: { "name": "...", "date": "...", "avatar": "url", "text": "..." }. Если атрибут не задан — используются встроенные данные. -->
+  <section class="reviews mb-16 sm:mb-20 lg:mb-[120px]" id="reviews" data-reviews='[{"name":"Иван Петров","date":"1 февраля 2026","avatar":"img/png/Reviews/Image-1.png","text":"Очень удобная платформа для продажи рассады. Оформил заявку за минуты, рекомендую!"},{"name":"Мария Сидорова","date":"25 января 2026","avatar":"img/png/Reviews/Image-1.png","text":"Быстро и понятно. Спасибо за оперативную поддержку."}, {"name":"Мария Сидорова","date":"25 января 2026","avatar":"img/png/Reviews/Image-1.png","text":"Быстро и понятно. Спасибо за оперативную поддержку."}, {"name":"Мария Сидорова","date":"25 января 2026","avatar":"img/png/Reviews/Image-1.png","text":"Быстро и понятно. Спасибо за оперативную поддержку."}, {"name":"Мария Сидорова","date":"25 января 2026","avatar":"img/png/Reviews/Image-1.png","text":"Быстро и понятно. Спасибо за оперативную поддержку."}]'>
+    <div class="container">
+      <h2 class="section-title reviews__title mb-6 sm:mb-10">Отзывы</h2>
+      <div class="reviews__container">
+        <button type="button" class="reviews__button-prev" aria-label="Предыдущий отзыв">
+          <img src="img/svg/slider_icon_pred.svg" alt="" class="reviews__button-icon" width="40" height="40" loading="lazy" decoding="async">
+        </button>
+        <div class="reviews__slider-wrap">
+          <div class="reviews__slider swiper">
+            <div class="swiper-wrapper"><!-- слайды генерируются через Lodash в main.js --></div>
+          </div>
+        </div>
+        <button type="button" class="reviews__button-next" aria-label="Следующий отзыв">
+          <img src="img/svg/slider_icon_next.svg" alt="" class="reviews__button-icon" width="40" height="40" loading="lazy" decoding="async">
+        </button>
+        <div class="swiper-pagination reviews__pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>
